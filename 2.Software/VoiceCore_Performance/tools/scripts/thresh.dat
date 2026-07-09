@@ -1,0 +1,10 @@
+fa=0.01,thresh=3.89
+fa=0.02,thresh=2.6
+fa=0.04,thresh=2.01
+fa=0.05,thresh=1.94
+fa=0.1,thresh=0.85
+fa=0.2,thresh=0.19
+fa=0.3,thresh=-0.3
+fa=0.4,thresh=-0.72
+fa=0.5,thresh=-0.94
+fa=0.8,thresh=-1.45

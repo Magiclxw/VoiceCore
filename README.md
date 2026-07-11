@@ -1,5 +1,5 @@
 ## 视频链接：
-[B站视频--功能演示及介绍](https://www.bilibili.com/)
+[B站视频--功能演示及介绍](https://b23.tv/6yXV3k1)
 ## 项目简介
 VoiceCore是一个语音键鼠外设，用户通过语音说出控制指令后，设备会做出相应的操作，如输入快捷键、自动点击、宏操作等。
 VoiceCore的PCB有两个版本，分别是通用版（Normal）和极速版（Performance），它们的区别如下：
@@ -9,8 +9,8 @@ VoiceCore的PCB有两个版本，分别是通用版（Normal）和极速版（Pe
 | **Normal** | CI1303 | 驻极体 | 约0.8s | 中噪 | 约500个 | 容易 |
 | **Performance** | US516P6 | 模拟硅麦 | 约0.2s | 低噪 | 约150个 | 较难 |
 
-github链接：[VoiceCore](https://github.com/Magiclxw/VoiceCore)   
-OSHWHub链接：[VoiceCore](https://oshwhub.com/magiclx/VoiceCore)
+
+OSHWHub链接：[VoiceCore](https://oshwhub.com/magiclx/project_xlrplkhx)
 
 
 ## 项目功能
@@ -48,28 +48,28 @@ OSHWHub链接：[VoiceCore](https://oshwhub.com/magiclx/VoiceCore)
 ## 原理解析
 本项目由以下部分组成，麦克风采集部分、CI1303/US516P6主控部分、CH9329模拟HID设备部分，本项目主要是通过麦克风接收语音信号并进行处理，提取人声进行解析，解析成功后主控把响应控制指令转换为CH9329对应通信协议发送给CH9329，CH9329再转换为标准HID键鼠信号到计算机。
 
-![架构图.png](1.doc/image/架构图.png)
+![架构图.png](3.Res/Doc/image/架构图.png)
 
 ### 麦克风电路：
 * 常规版   
 采用驻极体麦克风，通过差分信号连接到CI1303芯片。
 
-![驻极体麦克风电路.png](1.doc/image/驻极体麦克风电路.png)
+![驻极体麦克风电路.png](3.Res/Doc/image/驻极体麦克风电路.png)
 * 极速版   
 采用模拟硅麦克风，通过模拟信号连接到US516P6芯片。
 
-![模拟硅麦克风电路.png](1.doc/image/模拟硅麦电路.png)
+![模拟硅麦克风电路.png](3.Res/Doc/image/模拟硅麦电路.png)
 
 ### 下载控制电路：
 下载控制电路的功能为选择与USB电路导通的芯片，当按下按键时，电子开关截止，CI1303/US516P6断电，模拟开关控制信号被拉低，USB电路与CH340下载电路导通，松开按键后，CI1303/US516P6上电，进入boot模式，模拟开关控制信号仍被拉低，此时检测是否有需要固件烧录，检测超时后，CI1303/US516P6进入正常模式，拉高控制信号，USB电路与CH9329导通，接着芯片复位CH9329，使其重新初始化，进入正常工作状态。
 
 **状态图**
 
-![下载控制电路1.png](1.doc/image/下载控制电路状态图(1).png)  ![下载控制电路2.png](1.doc/image/下载控制电路状态图(2).png)
+![下载控制电路1.png](3.Res/Doc/image/下载控制电路状态图(1).png)  ![下载控制电路2.png](3.Res/Doc/image/下载控制电路状态图(2).png)
 
 | USB切换电路 | 串口下载电路 | 电源开关电路 |
 | --- | --- | --- |
-| ![USB切换电路.png](1.doc/image/USB切换电路.png) | ![串口下载电路.png](1.doc/image/串口下载电路.png) | ![电源开关电路.png](1.doc/image/电源开关电路.png) |
+| ![USB切换电路.png](3.Res/Doc/image/USB切换电路.png) | ![串口下载电路.png](3.Res/Doc/image/串口下载电路.png) | ![电源开关电路.png](3.Res/Doc/image/电源开关电路.png) |
 
 
 ## 固件
@@ -94,7 +94,7 @@ V01843
 
 
 ### 上位机界面
-![设备状态.png](1.doc/image/上位机界面.png)
+![设备状态.png](3.Res/Doc/image/上位机界面.png)
 
 ### 更新功能
 
@@ -103,9 +103,9 @@ V01843
 ## 外壳与支架
 设备外壳和支架为磁吸可分离设计
 ### 外壳模型
-![外壳模型.png](1.doc/image/外壳模型.JPG)
+![外壳模型.png](3.Res/Doc/image/外壳模型.JPG)
 ### 底座模型
-![底座模型.JPG](1.doc/image/底座模型.JPG)
+![底座模型.JPG](3.Res/Doc/image/底座模型.JPG)
 
 ## 注意事项
 * CH9329的串口波特率默认为9600，需要使用专用配置工具把波特率调整为115200
@@ -114,4 +114,4 @@ V01843
 
 ## 实物图
 
-![实物图1.jpg](1.doc/image/实物图.jpg)
+![实物图1.jpg](3.Res/Doc/image/实物图.jpg)

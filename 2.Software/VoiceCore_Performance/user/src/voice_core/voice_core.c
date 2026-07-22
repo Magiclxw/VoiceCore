@@ -117,15 +117,13 @@ static void cmd_handle_task(void *args) {
 
 int voice_core_init(void) {
   user_gpio_init();
-  init_device();
   init_ch9329();
+  init_device();
   init_led();
   reset_ch9329();
   init_hid_protocol();
   init_data_manager();
   
-  
-
   dm_read_gaming_env(&current_gaming_environment);
 
   s_custom_setting_queue = xQueueCreate(1, 16);

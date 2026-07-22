@@ -92,7 +92,7 @@ void init_ch9329(void) {
 
 void reset_ch9329() {
     user_gpio_set_value(CH9329_RST_PIN, 1);
-    uni_msleep(500);
+    // uni_msleep(1000);
     user_gpio_set_value(CH9329_RST_PIN, 0);
 }
 

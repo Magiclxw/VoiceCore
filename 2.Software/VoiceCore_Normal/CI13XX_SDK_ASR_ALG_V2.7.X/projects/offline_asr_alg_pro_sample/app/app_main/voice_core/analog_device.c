@@ -34,10 +34,6 @@ static const cmd_map_t global_combo_map[] = {
   {CMD_WORD_GB_SLEEP_LOCK,   KEYBOARD_MODIFIER_LEFTGUI,  {HID_KEY_L, 0,0,0,0,0}},
   {CMD_WORD_GB_FIND,         KEYBOARD_MODIFIER_LEFTCTRL, {HID_KEY_F, 0,0,0,0,0}},
   {CMD_WORD_GB_REPLACE,      KEYBOARD_MODIFIER_LEFTCTRL, {HID_KEY_H, 0,0,0,0,0}},
-  {CMD_WORD_GB_CLICK_1,      0,                         {HID_KEY_1, 0,0,0,0,0}},
-  {CMD_WORD_GB_CLICK_2,      0,                         {HID_KEY_2, 0,0,0,0,0}},
-  {CMD_WORD_GB_CLICK_3,      0,                         {HID_KEY_3, 0,0,0,0,0}},
-  {CMD_WORD_GB_CLICK_4,      0,                         {HID_KEY_4, 0,0,0,0,0}},
 };
 static const int global_combo_count = sizeof(global_combo_map) / sizeof(global_combo_map[0]);
 
@@ -279,6 +275,78 @@ static const cmd_map_t edge_cmd_map[] = {
   {CMD_WORD_EDGE_SCROLL_DOWN,       KEYBOARD_MODIFIER_LEFTSHIFT,                              {HID_KEY_KEYPAD_BACKSPACE, 0,0,0,0,0}},
 };
 static const int edge_cmd_count = sizeof(edge_cmd_map) / sizeof(edge_cmd_map[0]);
+
+static const cmd_map_t keyboard_mouse_cmd_map[] = {
+  {CMD_WORD_KB_A,            0,                          {HID_KEY_A, 0,0,0,0,0}},
+  {CMD_WORD_KB_B,            0,                          {HID_KEY_B, 0,0,0,0,0}},
+  {CMD_WORD_KB_C,            0,                          {HID_KEY_C, 0,0,0,0,0}},
+  {CMD_WORD_KB_D,            0,                          {HID_KEY_D, 0,0,0,0,0}},
+  {CMD_WORD_KB_E,            0,                          {HID_KEY_E, 0,0,0,0,0}},
+  {CMD_WORD_KB_F,            0,                          {HID_KEY_F, 0,0,0,0,0}},
+  {CMD_WORD_KB_G,            0,                          {HID_KEY_G, 0,0,0,0,0}},
+  {CMD_WORD_KB_H,            0,                          {HID_KEY_H, 0,0,0,0,0}},
+  {CMD_WORD_KB_I,            0,                          {HID_KEY_I, 0,0,0,0,0}},
+  {CMD_WORD_KB_J,            0,                          {HID_KEY_J, 0,0,0,0,0}},
+  {CMD_WORD_KB_K,            0,                          {HID_KEY_K, 0,0,0,0,0}},
+  {CMD_WORD_KB_L,            0,                          {HID_KEY_L, 0,0,0,0,0}},
+  {CMD_WORD_KB_M,            0,                          {HID_KEY_M, 0,0,0,0,0}},
+  {CMD_WORD_KB_N,            0,                          {HID_KEY_N, 0,0,0,0,0}},
+  {CMD_WORD_KB_O,            0,                          {HID_KEY_O, 0,0,0,0,0}},
+  {CMD_WORD_KB_P,            0,                          {HID_KEY_P, 0,0,0,0,0}},
+  {CMD_WORD_KB_Q,            0,                          {HID_KEY_Q, 0,0,0,0,0}},
+  {CMD_WORD_KB_R,            0,                          {HID_KEY_R, 0,0,0,0,0}},
+  {CMD_WORD_KB_S,            0,                          {HID_KEY_S, 0,0,0,0,0}},
+  {CMD_WORD_KB_T,            0,                          {HID_KEY_T, 0,0,0,0,0}},
+  {CMD_WORD_KB_U,            0,                          {HID_KEY_U, 0,0,0,0,0}},
+  {CMD_WORD_KB_V,            0,                          {HID_KEY_V, 0,0,0,0,0}},
+  {CMD_WORD_KB_W,            0,                          {HID_KEY_W, 0,0,0,0,0}},
+  {CMD_WORD_KB_X,            0,                          {HID_KEY_X, 0,0,0,0,0}},
+  {CMD_WORD_KB_Y,            0,                          {HID_KEY_Y, 0,0,0,0,0}},
+  {CMD_WORD_KB_Z,            0,                          {HID_KEY_Z, 0,0,0,0,0}},
+  {CMD_WORD_KB_0,            0,                          {HID_KEY_0, 0,0,0,0,0}},
+  {CMD_WORD_KB_1,            0,                          {HID_KEY_1, 0,0,0,0,0}},
+  {CMD_WORD_KB_2,            0,                          {HID_KEY_2, 0,0,0,0,0}},
+  {CMD_WORD_KB_3,            0,                          {HID_KEY_3, 0,0,0,0,0}},
+  {CMD_WORD_KB_4,            0,                          {HID_KEY_4, 0,0,0,0,0}},
+  {CMD_WORD_KB_5,            0,                          {HID_KEY_5, 0,0,0,0,0}},
+  {CMD_WORD_KB_6,            0,                          {HID_KEY_6, 0,0,0,0,0}},
+  {CMD_WORD_KB_7,            0,                          {HID_KEY_7, 0,0,0,0,0}},
+  {CMD_WORD_KB_8,            0,                          {HID_KEY_8, 0,0,0,0,0}},
+  {CMD_WORD_KB_9,            0,                          {HID_KEY_9, 0,0,0,0,0}},
+  {CMD_WORD_KB_SHIFT,        KEYBOARD_MODIFIER_LEFTSHIFT,{0,0,0,0,0,0}},
+  {CMD_WORD_KB_CTRL,         KEYBOARD_MODIFIER_LEFTCTRL, {0,0,0,0,0,0}},
+  {CMD_WORD_KB_ALT,          KEYBOARD_MODIFIER_LEFTALT,  {0,0,0,0,0,0}},
+  {CMD_WORD_KB_WIN,          KEYBOARD_MODIFIER_LEFTGUI,  {0,0,0,0,0,0}},
+  {CMD_WORD_KB_MENU,         0,                          {HID_KEY_MENU, 0,0,0,0,0}},
+  {CMD_WOPD_KB_ENTER,        0,                          {HID_KEY_ENTER, 0,0,0,0,0}},
+  {CMD_WORD_KB_SPACE,        0,                          {HID_KEY_SPACE, 0,0,0,0,0}},
+  {CMD_WORD_KB_TAB,          0,                          {HID_KEY_TAB, 0,0,0,0,0}},
+  {CMD_WORD_KB_BACKSPACE,    0,                          {HID_KEY_BACKSPACE, 0,0,0,0,0}},
+  {CMD_WORD_KB_DELETE,       0,                          {HID_KEY_DELETE, 0,0,0,0,0}},
+  {CMD_WORD_KB_INSERT,       0,                          {HID_KEY_INSERT, 0,0,0,0,0}},
+  {CMD_WORD_KB_HOME,         0,                          {HID_KEY_HOME, 0,0,0,0,0}},
+  {CMD_WORD_KB_END,          0,                          {HID_KEY_END, 0,0,0,0,0}},
+  {CMD_WORD_KB_PAGE_UP,      0,                          {HID_KEY_PAGE_UP, 0,0,0,0,0}},
+  {CMD_WORD_KB_PAGE_DOWN,    0,                          {HID_KEY_PAGE_DOWN, 0,0,0,0,0}},
+  {CMD_WORD_KB_CAPS_LOCK,    0,                          {HID_KEY_CAPS_LOCK, 0,0,0,0,0}},
+  {CMD_WORD_KB_ESC,          0,                          {HID_KEY_ESCAPE, 0,0,0,0,0}},
+  {CMD_WORD_KB_SCREEN_SHOT,  0,                          {HID_KEY_PRINT_SCREEN, 0,0,0,0,0}},
+  {CMD_WORD_KB_F1,           0,                          {HID_KEY_F1, 0,0,0,0,0}},
+  {CMD_WORD_KB_F2,           0,                          {HID_KEY_F2, 0,0,0,0,0}},
+  {CMD_WORD_KB_F3,           0,                          {HID_KEY_F3, 0,0,0,0,0}},
+  {CMD_WORD_KB_F4,           0,                          {HID_KEY_F4, 0,0,0,0,0}},
+  {CMD_WORD_KB_F5,           0,                          {HID_KEY_F5, 0,0,0,0,0}},
+  {CMD_WORD_KB_F6,           0,                          {HID_KEY_F6, 0,0,0,0,0}},
+  {CMD_WORD_KB_F7,           0,                          {HID_KEY_F7, 0,0,0,0,0}},
+  {CMD_WORD_KB_F8,           0,                          {HID_KEY_F8, 0,0,0,0,0}},
+  {CMD_WORD_KB_F9,           0,                          {HID_KEY_F9, 0,0,0,0,0}},
+  {CMD_WORD_KB_F10,          0,                          {HID_KEY_F10, 0,0,0,0,0}},
+  {CMD_WORD_KB_F11,          0,                          {HID_KEY_F11, 0,0,0,0,0}},
+  {CMD_WORD_KB_F12,          0,                          {HID_KEY_F12, 0,0,0,0,0}},
+  {CMD_WORD_KB_ARROW_UP,     0,                          {HID_KEY_ARROW_UP, 0,0,0,0,0}},
+  {CMD_WORD_KB_ARROW_DOWN,   0,                          {HID_KEY_ARROW_DOWN, 0,0,0,0,0}},
+};
+static const int kb_mouse_cmd_count = sizeof(keyboard_mouse_cmd_map) / sizeof(keyboard_mouse_cmd_map[0]);
 
 static const cmd_map_t macro_cmd_map[] = { 
   {CMD_WORD_SW_FACE_FRONT,},
@@ -706,6 +774,22 @@ bool exec_edge_cmd(uint16_t id) {
                                   edge_cmd_map[i].keycode[3],
                                   edge_cmd_map[i].keycode[4],
                                   edge_cmd_map[i].keycode[5]);
+        return true;
+    }
+  }
+  return false;
+}
+
+bool exec_kb_ms_cmd(uint16_t id) {
+  for (int i = 0; i < kb_mouse_cmd_count; i++) {
+    if (keyboard_mouse_cmd_map[i].cmd_id == id) {
+        kb_input_combination_key(keyboard_mouse_cmd_map[i].modifier,
+                                  keyboard_mouse_cmd_map[i].keycode[0],
+                                  keyboard_mouse_cmd_map[i].keycode[1],
+                                  keyboard_mouse_cmd_map[i].keycode[2],
+                                  keyboard_mouse_cmd_map[i].keycode[3],
+                                  keyboard_mouse_cmd_map[i].keycode[4],
+                                  keyboard_mouse_cmd_map[i].keycode[5]);
         return true;
     }
   }

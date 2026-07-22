@@ -24,6 +24,7 @@
 #define WORKING_ENV_PS              (TU_BIT(6))
 #define WORKING_ENV_SOLIDWORKS      (TU_BIT(7))
 #define WORKING_ENV_EDGE            (TU_BIT(8))
+#define WORKING_ENV_KB_MS           (TU_BIT(9))
 
 #define GAMING_ENV_NONE             (0)
 #define GAMING_ENV_DELTA_FORCE      (TU_BIT(0))

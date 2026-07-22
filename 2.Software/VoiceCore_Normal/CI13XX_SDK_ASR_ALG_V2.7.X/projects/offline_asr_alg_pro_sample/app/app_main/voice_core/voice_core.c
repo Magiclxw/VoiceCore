@@ -518,6 +518,18 @@ static bool update_working_env(uint16_t id) {
       ret = true;
       break;
     }
+    case CMD_WORD_ENTER_KB_MS:
+    {
+      current_working_environment |= WORKING_ENV_KB_MS;
+      ret = true;
+      break;
+    }
+    case CMD_WORD_EXIT_KB_MS:
+    {
+      current_working_environment &= ~WORKING_ENV_KB_MS;
+      ret = true;
+      break;
+    }
     default : ret = false;
   }
   return ret;
@@ -598,5 +610,9 @@ static bool execute_working_command(uint16_t id) {
     if (current_working_environment & WORKING_ENV_EDGE) {
         if (exec_edge_cmd(id)) return true;
     }
+    if (current_working_environment & WORKING_ENV_KB_MS) {
+        if (exec_kb_ms_cmd(id)) return true;
+    }
+
     return false;
 }

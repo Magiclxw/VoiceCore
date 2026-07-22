@@ -28,7 +28,6 @@ void init_device(void) {
     // 拉高模拟开关控制引脚，导通CH9329与USB通信
     user_gpio_init();
     user_gpio_set_mode(SWITCH_SIGNAL_GPIO, GPIO_MODE_OUT);
-    user_gpio_set_pull_mode(SWITCH_SIGNAL_GPIO, GPIO_PULL_UP_DOWN);
     user_gpio_set_value(SWITCH_SIGNAL_GPIO, 1);
 }
 

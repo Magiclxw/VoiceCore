@@ -1,0 +1,68 @@
+#ifndef INC_UNI_CMD_CODE_H_
+#define INC_UNI_CMD_CODE_H_
+
+typedef struct {
+  uni_u8      cmd_code; /* cmd code fro send base on SUCP */
+  const char  *cmd_str; /* action string on UDP */;
+} cmd_code_map_t;
+
+const cmd_code_map_t g_cmd_code_arry[] = {
+  {0x0, "wakeup_uni"},
+  {0x1, "exitUni"},
+  {0x2, "toNormalMode"},
+  {0x3, "quitNormalMode"},
+  {0x4, "toKeepAwake"},
+  {0x5, "toAutoClick"},
+  {0x6, "inputPassword"},
+  {0x7, "selectAll"},
+  {0x8, "copy"},
+  {0x9, "cut"},
+  {0xa, "undo"},
+  {0xb, "redo"},
+  {0xc, "paste"},
+  {0xd, "sleepLock"},
+  {0xe, "find"},
+  {0xf, "replace"},
+  {0x10, "leftClick"},
+  {0x11, "rightClick"},
+  {0x12, "macro"},
+  {0x13, "scrollUp"},
+  {0x14, "scrollDown"},
+  {0x15, "mute"},
+  {0x16, "volUp"},
+  {0x17, "volDown"},
+  {0x18, "playPause"},
+  {0x19, "openMail"},
+  {0x1a, "openCalc"},
+  {0x1b, "openPc"},
+  {0x1c, "openBrowser"},
+  {0x1d, "prevTrack"},
+  {0x1e, "nextTrack"},
+  {0x1f, "arrowUp"},
+  {0x20, "arrowDown"},
+  {0x21, "arrowLeft"},
+  {0x22, "arrowRight"},
+  {0x23, "delete"},
+  {0x24, "backspace"},
+  {0x25, "enter"},
+  {0x26, "capsLock"},
+  {0x27, "keypad"},
+  {0x28, "esc"},
+  {0x29, "num0"},
+  {0x2a, "num1"},
+  {0x2b, "num2"},
+  {0x2c, "num3"},
+  {0x2d, "num4"},
+  {0x2e, "num5"},
+  {0x2f, "num6"},
+  {0x30, "num7"},
+  {0x31, "num8"},
+  {0x32, "num9"},
+  {0x33, "plus"},
+  {0x34, "sub"},
+  {0x35, "mult"},
+  {0x36, "div"},
+  {0x37, "equal"},
+};
+
+#endif

@@ -1,0 +1,1454 @@
+[
+  {
+    "name": "模式",
+    "groups": [
+      {
+        "name": "正常工作模式",
+        "enterVoice": "切换到正常工作模式",
+        "exitVoice": "",
+        "items": [
+          {
+            "subVoice": "无"
+          }
+        ],
+        "subGroups": [
+          {
+            "name": "全局",
+            "enterVoice": "进入通用环境",
+            "exitVoice": "退出通用环境",
+            "obj": "计算机",
+            "items": [
+              {
+                "voice": "全选",
+                "operate": "Ctrl+A",
+                "action": "selectAll"
+              },
+              {
+                "voice": "复制",
+                "operate": "Ctrl+C",
+                "action": "copy",
+                "semanticTag": 1001
+              },
+              {
+                "voice": "剪切",
+                "operate": "Ctrl+X",
+                "action": "cut",
+                "semanticTag": 1002
+              },
+              {
+                "voice": "撤销",
+                "operate": "Ctrl+Z",
+                "action": "undo",
+                "semanticTag": 1003
+              },
+              {
+                "voice": "重做",
+                "operate": "Ctrl+Y",
+                "action": "redo",
+                "semanticTag": 1004
+              },
+              {
+                "voice": "粘贴",
+                "operate": "Ctrl+V",
+                "action": "paste",
+                "semanticTag": 1005
+              },
+              {
+                "voice": "确认休眠",
+                "operate": "Win+L",
+                "action": "sleepLock",
+                "semanticTag": 1006
+              },
+              {
+                "voice": "查找",
+                "operate": "Ctrl+F",
+                "action": "find",
+                "semanticTag": 1007
+              },
+              {
+                "voice": "替换",
+                "operate": "Ctrl+H",
+                "action": "replace",
+                "semanticTag": 1008
+              },
+              {
+                "voice": "点击左键",
+                "action": "leftClick",
+                "semanticTag": 1009
+              },
+              {
+                "voice": "点击右键",
+                "action": "rightClick",
+                "semanticTag": 1010
+              },
+              {
+                "voice": "静音",
+                "action": "mute",
+                "semanticTag": 1011
+              },
+              {
+                "voice": "增加音量/提升音量",
+                "action": "volUp",
+                "semanticTag": 1012
+              },
+              {
+                "voice": "减小音量/降低音量",
+                "action": "volDown",
+                "semanticTag": 1013
+              },
+              {
+                "voice": "停止播放/暂停播放/开始播放/恢复播放",
+                "action": "playPause",
+                "semanticTag": 1014
+              },
+              {
+                "voice": "打开邮箱",
+                "action": "openMail",
+                "semanticTag": 1015
+              },
+              {
+                "voice": "打开计算器",
+                "action": "openCalc",
+                "semanticTag": 1016
+              },
+              {
+                "voice": "打开我的电脑",
+                "action": "openPc",
+                "semanticTag": 1017
+              },
+              {
+                "voice": "打开浏览器",
+                "action": "openBrowser",
+                "semanticTag": 1018
+              },
+              {
+                "voice": "单击一键",
+                "operate": "单击NUM1",
+                "action": "key1",
+                "semanticTag": 1019
+              },
+              {
+                "voice": "单击二键",
+                "operate": "单击NUM2",
+                "action": "key2",
+                "semanticTag": 1020
+              },
+              {
+                "voice": "单击三键",
+                "operate": "单击NUM3",
+                "action": "key3",
+                "semanticTag": 1021
+              },
+              {
+                "voice": "组合键一",
+                "action": "comb1",
+                "semanticTag": 1030
+              },
+              {
+                "voice": "组合键二",
+                "action": "comb2",
+                "semanticTag": 1031
+              },
+              {
+                "voice": "组合键三",
+                "action": "comb3",
+                "semanticTag": 1032
+              },
+              {
+                "voice": "组合键四",
+                "action": "comb4",
+                "semanticTag": 1033
+              },
+              {
+                "voice": "组合键五",
+                "action": "comb5",
+                "semanticTag": 1034
+              },
+              {
+                "voice": "组合键六",
+                "action": "comb6",
+                "semanticTag": 1035
+              },
+              {
+                "voice": "组合键七",
+                "action": "comb7",
+                "semanticTag": 1036
+              },
+              {
+                "voice": "组合键八",
+                "action": "comb8",
+                "semanticTag": 1037
+              },
+              {
+                "voice": "组合键九",
+                "action": "comb9",
+                "semanticTag": 1038
+              },
+              {
+                "voice": "组合键十",
+                "action": "comb10",
+                "semanticTag": 1039
+              },
+              {
+                "voice": "鼠标上移",
+                "action": "mouseUp",
+                "semanticTag": 1023
+              },
+              {
+                "voice": "鼠标下移",
+                "action": "mouseDown",
+                "semanticTag": 1024
+              },
+              {
+                "voice": "鼠标左移",
+                "action": "mouseLeft",
+                "semanticTag": 1025
+              },
+              {
+                "voice": "鼠标右移",
+                "action": "mouseRight",
+                "semanticTag": 1026
+              },
+              {
+                "voice": "停止移动",
+                "action": "mouseStop",
+                "semanticTag": 1027
+              },
+              {
+                "voice": "上一首",
+                "action": "prevTrack",
+                "semanticTag": 1028
+              },
+              {
+                "voice": "下一首",
+                "action": "nextTrack",
+                "semanticTag": 1029
+              },
+              {
+                "voice": "组合键一",
+                "action": "comb1",
+                "semanticTag": 1030
+              },
+              {
+                "voice": "组合键二",
+                "action": "comb2",
+                "semanticTag": 1031
+              },
+              {
+                "voice": "组合键三",
+                "action": "comb3",
+                "semanticTag": 1032
+              },
+              {
+                "voice": "组合键四",
+                "action": "comb4",
+                "semanticTag": 1033
+              },
+              {
+                "voice": "组合键五",
+                "action": "comb5",
+                "semanticTag": 1034
+              },
+              {
+                "voice": "组合键六",
+                "action": "comb6",
+                "semanticTag": 1035
+              },
+              {
+                "voice": "组合键七",
+                "action": "comb7",
+                "semanticTag": 1036
+              },
+              {
+                "voice": "组合键八",
+                "action": "comb8",
+                "semanticTag": 1037
+              },
+              {
+                "voice": "组合键九",
+                "action": "comb9",
+                "semanticTag": 1038
+              },
+              {
+                "voice": "组合键十",
+                "action": "comb10",
+                "semanticTag": 1039
+              }
+            ],
+            "enterTag": 21,
+            "exitTag": 22
+          },
+          {
+            "name": "立创eda",
+            "enterVoice": "进入立创设计",
+            "exitVoice": "退出立创设计",
+            "obj": "切换单位",
+            "items": [
+              {
+                "voice": "切换单位",
+                "operate": "Q",
+                "action": "toggleUnit",
+                "semanticTag": 1180
+              },
+              {
+                "voice": "左对齐",
+                "operate": "Ctrl+Shift+L",
+                "action": "alignLeft",
+                "semanticTag": 1181
+              },
+              {
+                "voice": "左右居中",
+                "operate": "Shift+Alt+E",
+                "action": "alignCenterX",
+                "semanticTag": 1182
+              },
+              {
+                "voice": "右对齐",
+                "operate": "Ctrl+Shift+R",
+                "action": "alignRight",
+                "semanticTag": 1183
+              },
+              {
+                "voice": "顶部对齐",
+                "operate": "Ctrl+Shift+O",
+                "action": "alignTop",
+                "semanticTag": 1184
+              },
+              {
+                "voice": "上下居中",
+                "operate": "Shift+Alt+H",
+                "action": "alignCenterY",
+                "semanticTag": 1185
+              },
+              {
+                "voice": "底部对齐",
+                "operate": "Ctrl+Shift+B",
+                "action": "alignBottom",
+                "semanticTag": 1186
+              },
+              {
+                "voice": "水平等距分布",
+                "operate": "Ctrl+Shift+H",
+                "action": "distributeX",
+                "semanticTag": 1187
+              },
+              {
+                "voice": "垂直等距分布",
+                "operate": "Ctrl+Shift+E",
+                "action": "distributeY",
+                "semanticTag": 1188
+              },
+              {
+                "voice": "放置标签",
+                "operate": "Alt+N",
+                "action": "placeLabel",
+                "semanticTag": 1189
+              },
+              {
+                "voice": "绘制文本",
+                "operate": "Alt+T",
+                "action": "drawText",
+                "semanticTag": 1190
+              },
+              {
+                "voice": "差分对布线",
+                "operate": "Alt+D",
+                "action": "diffPair",
+                "semanticTag": 1191
+              },
+              {
+                "voice": "等长调节",
+                "operate": "Shift+A",
+                "action": "lengthTune",
+                "semanticTag": 1192
+              },
+              {
+                "voice": "放置过孔",
+                "operate": "Alt+V",
+                "action": "placeVia",
+                "semanticTag": 1193
+              },
+              {
+                "voice": "切换到顶层",
+                "operate": "Alt+T",
+                "action": "toTopLayer",
+                "semanticTag": 1194
+              },
+              {
+                "voice": "切换到底层",
+                "operate": "Alt+B",
+                "action": "toBottomLayer",
+                "semanticTag": 1195
+              },
+              {
+                "voice": "重建铺铜",
+                "operate": "Shift+B",
+                "action": "rebuildCopper",
+                "semanticTag": 1196
+              },
+              {
+                "voice": "测量距离",
+                "operate": "Alt+M",
+                "action": "measureDist",
+                "semanticTag": 1197
+              },
+              {
+                "voice": "隐藏飞线",
+                "operate": "Ctrl+R",
+                "action": "hideLine",
+                "semanticTag": 1198
+              },
+              {
+                "voice": "下一层",
+                "operate": "Num+",
+                "action": "nextLayer",
+                "semanticTag": 1199
+              },
+              {
+                "voice": "上一层",
+                "operate": "Num-",
+                "action": "prvLayer",
+                "semanticTag": 1200
+              }
+            ]
+          },
+          {
+            "name": "WPS",
+            "enterVoice": "进入幻灯片",
+            "exitVoice": "退出幻灯片",
+            "obj": "PPT",
+            "items": [
+              {
+                "voice": "PPT",
+                "operate": "Shift+F5",
+                "action": "play"
+              },
+              {
+                "voice": "从头播放幻灯片",
+                "operate": "F5",
+                "action": "playFromStart",
+                "semanticTag": 1321
+              },
+              {
+                "voice": "下一页",
+                "operate": "↓",
+                "action": "nextSlide",
+                "semanticTag": 1322
+              },
+              {
+                "voice": "上一页",
+                "operate": "↑",
+                "action": "prevSlide",
+                "semanticTag": 1323
+              },
+              {
+                "voice": "取消画笔",
+                "operate": "Ctrl+A",
+                "action": "clearPen",
+                "semanticTag": 1324
+              },
+              {
+                "voice": "画笔/水彩笔",
+                "operate": "Ctrl+P",
+                "action": "penBrush",
+                "semanticTag": 1325
+              },
+              {
+                "voice": "荧光笔",
+                "operate": "Ctrl+I",
+                "action": "highlighter",
+                "semanticTag": 1326
+              },
+              {
+                "voice": "橡皮擦",
+                "operate": "Ctrl+E",
+                "action": "eraser",
+                "semanticTag": 1327
+              },
+              {
+                "voice": "新建幻灯片",
+                "operate": "Ctrl+M",
+                "action": "newSlide",
+                "semanticTag": 1328
+              },
+              {
+                "voice": "加粗",
+                "operate": "Ctrl+B",
+                "action": "overStriking",
+                "semanticTag": 1350
+              },
+              {
+                "voice": "倾斜",
+                "operate": "Ctrl+I",
+                "action": "italic",
+                "semanticTag": 1351
+              },
+              {
+                "voice": "下划线",
+                "operate": "Ctrl+U",
+                "action": "underline",
+                "semanticTag": 1352
+              },
+              {
+                "voice": "增大字号",
+                "operate": "Ctrl+]",
+                "action": "fontSizeUp",
+                "semanticTag": 1353
+              },
+              {
+                "voice": "减小字号",
+                "operate": "Ctrl+[",
+                "action": "fontSizeDown",
+                "semanticTag": 1354
+              },
+              {
+                "voice": "左对齐",
+                "operate": "Ctrl+L",
+                "action": "alignLeft",
+                "semanticTag": 1181
+              },
+              {
+                "voice": "居中对齐",
+                "operate": "Ctrl+E",
+                "action": "alignCenter",
+                "semanticTag": 1355
+              },
+              {
+                "voice": "右对齐",
+                "operate": "Ctrl+R",
+                "action": "alignRight",
+                "semanticTag": 1183
+              },
+              {
+                "voice": "两端对齐",
+                "operate": "Ctrl+J",
+                "action": "alignJustify",
+                "semanticTag": 1356
+              },
+              {
+                "voice": "截屏",
+                "operate": "Ctrl+Alt+X",
+                "action": "screenshot",
+                "semanticTag": 1357
+              },
+              {
+                "voice": "翻译",
+                "operate": "F6",
+                "action": "translate",
+                "semanticTag": 1358
+              },
+              {
+                "voice": "加粗",
+                "operate": "Ctrl+Shift+.",
+                "action": "fontSizeUp",
+                "semanticTag": 1350
+              },
+              {
+                "voice": "减小字号",
+                "operate": "Ctrl+Shift+,",
+                "action": "fontSizeDown",
+                "semanticTag": 1354
+              },
+              {
+                "voice": "换行",
+                "operate": "Alt+Enter",
+                "action": "lineBreak",
+                "semanticTag": 1380
+              },
+              {
+                "voice": "输入日期",
+                "operate": "Ctrl+;",
+                "action": "inputDate",
+                "semanticTag": 1381
+              },
+              {
+                "voice": "输入时间",
+                "operate": "Ctrl+Shift+;",
+                "action": "inputTime",
+                "semanticTag": 1382
+              },
+              {
+                "voice": "超链接",
+                "operate": "Ctrl+K",
+                "action": "hyperlink",
+                "semanticTag": 1383
+              },
+              {
+                "voice": "向上移动",
+                "operate": "Shift+Enter",
+                "action": "moveUp",
+                "semanticTag": 1384
+              },
+              {
+                "voice": "向下移动",
+                "operate": "Enter",
+                "action": "moveDown",
+                "semanticTag": 1385
+              },
+              {
+                "voice": "向左移动",
+                "operate": "Shift+Tab",
+                "action": "moveLeft",
+                "semanticTag": 1386
+              },
+              {
+                "voice": "向右移动",
+                "operate": "Tab",
+                "action": "moveRight",
+                "semanticTag": 1387
+              },
+              {
+                "voice": "合并单元格",
+                "operate": "Ctrl+M",
+                "action": "mergeCells",
+                "semanticTag": 1388
+              },
+              {
+                "voice": "菜单",
+                "operate": "Shift+F10",
+                "action": "contextMenu",
+                "semanticTag": 1389
+              },
+              {
+                "voice": "筛选",
+                "operate": "Ctrl+Shift+L",
+                "action": "filter",
+                "semanticTag": 1390
+              },
+              {
+                "voice": "智能填充",
+                "operate": "Ctrl+E",
+                "action": "flashFill",
+                "semanticTag": 1391
+              }
+            ]
+          },
+          {
+            "name": "PhotoShop",
+            "enterVoice": "进入修图",
+            "exitVoice": "退出修图",
+            "obj": "移动工具",
+            "items": [
+              {
+                "voice": "移动工具",
+                "operate": "V",
+                "action": "moveTool",
+                "semanticTag": 1400
+              },
+              {
+                "voice": "框选工具",
+                "operate": "M",
+                "action": "marqueeTool",
+                "semanticTag": 1401
+              },
+              {
+                "voice": "套索工具",
+                "operate": "L",
+                "action": "lassoTool",
+                "semanticTag": 1402
+              },
+              {
+                "voice": "魔棒工具",
+                "operate": "W",
+                "action": "magicWand",
+                "semanticTag": 1403
+              },
+              {
+                "voice": "裁剪工具",
+                "operate": "C",
+                "action": "cropTool",
+                "semanticTag": 1404
+              },
+              {
+                "voice": "吸管工具",
+                "operate": "I",
+                "action": "eyedropper",
+                "semanticTag": 1405
+              },
+              {
+                "voice": "画笔工具",
+                "operate": "B",
+                "action": "brushTool",
+                "semanticTag": 1406
+              },
+              {
+                "voice": "橡皮擦工具",
+                "operate": "E",
+                "action": "eraserTool",
+                "semanticTag": 1407
+              },
+              {
+                "voice": "渐变工具",
+                "operate": "G",
+                "action": "gradientTool",
+                "semanticTag": 1408
+              },
+              {
+                "voice": "文字工具",
+                "operate": "T",
+                "action": "textTool",
+                "semanticTag": 1409
+              },
+              {
+                "voice": "手型工具",
+                "operate": "H",
+                "action": "handTool",
+                "semanticTag": 1410
+              },
+              {
+                "voice": "缩放工具",
+                "operate": "Z",
+                "action": "zoomTool",
+                "semanticTag": 1411
+              },
+              {
+                "voice": "复制图层",
+                "operate": "Ctrl+J",
+                "action": "dupLayer",
+                "semanticTag": 1412
+              },
+              {
+                "voice": "新建图层",
+                "operate": "Ctrl+Shift+N",
+                "action": "newLayer",
+                "semanticTag": 1413
+              },
+              {
+                "voice": "合并图层",
+                "operate": "Ctrl+E",
+                "action": "mergeLayer",
+                "semanticTag": 1414
+              },
+              {
+                "voice": "取消选择",
+                "operate": "Ctrl+D",
+                "action": "deselect",
+                "semanticTag": 1415
+              },
+              {
+                "voice": "重新选择",
+                "operate": "Ctrl+Shift+D",
+                "action": "reselect",
+                "semanticTag": 1416
+              },
+              {
+                "voice": "自由变换",
+                "operate": "Ctrl+T",
+                "action": "freeTransform",
+                "semanticTag": 1417
+              },
+              {
+                "voice": "色阶调整",
+                "operate": "Ctrl+L",
+                "action": "levels",
+                "semanticTag": 1418
+              },
+              {
+                "voice": "曲线调整",
+                "operate": "Ctrl+M",
+                "action": "curves",
+                "semanticTag": 1419
+              },
+              {
+                "voice": "色彩校正",
+                "operate": "Ctrl+Alt+Shift+B",
+                "action": "colorCorrect",
+                "semanticTag": 1420
+              },
+              {
+                "voice": "黑白调整",
+                "operate": "Ctrl+Shift+B",
+                "action": "blackWhite",
+                "semanticTag": 1421
+              },
+              {
+                "voice": "重复滤镜",
+                "operate": "Ctrl+F",
+                "action": "repeatFilter",
+                "semanticTag": 1422
+              },
+              {
+                "voice": "显示网络/隐藏网络",
+                "operate": "Ctrl+;",
+                "action": "toggleGrid",
+                "semanticTag": 1423
+              },
+              {
+                "voice": "显示参考线/隐藏参考线",
+                "operate": "Ctrl+Shift+;",
+                "action": "toggleGuide",
+                "semanticTag": 1424
+              },
+              {
+                "voice": "切换面板显示",
+                "operate": "Tab",
+                "action": "togglePanel",
+                "semanticTag": 1425
+              }
+            ]
+          },
+          {
+            "name": "SolidWorks",
+            "enterVoice": "进入建模",
+            "exitVoice": "退出建模",
+            "obj": "正视于",
+            "items": [
+              {
+                "voice": "正视于",
+                "operate": "Ctrl+8",
+                "action": "faceFront",
+                "semanticTag": 1450
+              },
+              {
+                "voice": "自动缩放",
+                "operate": "F",
+                "action": "zoomFit",
+                "semanticTag": 1451
+              },
+              {
+                "voice": "工具栏",
+                "operate": "S",
+                "action": "toolbar",
+                "semanticTag": 1452
+              },
+              {
+                "voice": "画直线",
+                "operate": "L",
+                "action": "drawLine",
+                "semanticTag": 1453
+              },
+              {
+                "voice": "画矩形",
+                "operate": "R",
+                "action": "drawRect",
+                "semanticTag": 1454
+              },
+              {
+                "voice": "画圆",
+                "operate": "C",
+                "action": "drawCircle",
+                "semanticTag": 1455
+              },
+              {
+                "voice": "画三角形",
+                "operate": "T",
+                "action": "drawTriangle",
+                "semanticTag": 1456
+              },
+              {
+                "voice": "隐藏零部件",
+                "operate": "Tab",
+                "action": "hidePart",
+                "semanticTag": 1457
+              },
+              {
+                "voice": "显示零部件",
+                "operate": "Shift+Tab",
+                "action": "showPart",
+                "semanticTag": 1458
+              }
+            ]
+          },
+          {
+            "name": "VScode",
+            "enterVoice": "进入代码编辑器",
+            "exitVoice": "退出代码编辑器",
+            "obj": "命令面板",
+            "items": [
+              {
+                "voice": "命令面板",
+                "operate": "Ctrl+Shift+P",
+                "action": "cmdPalette",
+                "semanticTag": 1500
+              },
+              {
+                "voice": "打开终端",
+                "operate": "Ctrl+,",
+                "action": "openTerm",
+                "semanticTag": 1501
+              },
+              {
+                "voice": "新建窗口",
+                "operate": "Ctrl+Shift+N",
+                "action": "newWindow",
+                "semanticTag": 1502
+              },
+              {
+                "voice": "关闭窗口",
+                "operate": "Ctrl+Shift+W",
+                "action": "closeWindow",
+                "semanticTag": 1503
+              },
+              {
+                "voice": "格式化",
+                "operate": "Shift+Alt+F",
+                "action": "formatCode",
+                "semanticTag": 1504
+              },
+              {
+                "voice": "注释",
+                "operate": "Shift+Alt+A",
+                "action": "commentLine",
+                "semanticTag": 1505
+              },
+              {
+                "voice": "缩进",
+                "operate": "Ctrl+]",
+                "action": "indent",
+                "semanticTag": 1506
+              },
+              {
+                "voice": "取消缩进",
+                "operate": "Ctrl+[",
+                "action": "outdent",
+                "semanticTag": 1507
+              },
+              {
+                "voice": "转到行首",
+                "operate": "Home",
+                "action": "goHome",
+                "semanticTag": 1508
+              },
+              {
+                "voice": "转到行尾",
+                "operate": "End",
+                "action": "goEnd",
+                "semanticTag": 1509
+              },
+              {
+                "voice": "开始调试",
+                "operate": "F5",
+                "action": "startDebug",
+                "semanticTag": 1510
+              },
+              {
+                "voice": "停止调试",
+                "operate": "Shift+F5",
+                "action": "stopDebug",
+                "semanticTag": 1511
+              },
+              {
+                "voice": "上一个位置",
+                "operate": "Ctrl+Alt+←",
+                "action": "prevPos",
+                "semanticTag": 1512
+              },
+              {
+                "voice": "下一个位置",
+                "operate": "Ctrl+Alt+→",
+                "action": "nextPos",
+                "semanticTag": 1513
+              },
+              {
+                "voice": "转到定义",
+                "operate": "F12",
+                "action": "goToDef",
+                "semanticTag": 1514
+              },
+              {
+                "voice": "转到声明",
+                "operate": "Ctrl+F12",
+                "action": "goToDecl",
+                "semanticTag": 1515
+              }
+            ]
+          },
+          {
+            "name": "Edge",
+            "enterVoice": "进入浏览器",
+            "exitVoice": "退出浏览器",
+            "obj": "历史记录",
+            "items": [
+              {
+                "voice": "历史记录",
+                "operate": "Ctrl+H",
+                "action": "history",
+                "semanticTag": 1580
+              },
+              {
+                "voice": "打开下载文件夹",
+                "operate": "Ctrl+J",
+                "action": "openDownloads",
+                "semanticTag": 1581
+              },
+              {
+                "voice": "下一个选项卡",
+                "operate": "Ctrl+Tab",
+                "action": "nextTab",
+                "semanticTag": 1582
+              },
+              {
+                "voice": "上一个选项卡",
+                "operate": "Ctrl+Shift+Tab",
+                "action": "prevTab",
+                "semanticTag": 1583
+              },
+              {
+                "voice": "返回",
+                "operate": "Alt+←",
+                "action": "back",
+                "semanticTag": 1584
+              },
+              {
+                "voice": "前进",
+                "operate": "Alt+→",
+                "action": "forward",
+                "semanticTag": 1585
+              },
+              {
+                "voice": "全屏",
+                "operate": "F11",
+                "action": "fullscreen",
+                "semanticTag": 1586
+              },
+              {
+                "voice": "向上滚动",
+                "operate": "Space",
+                "action": "scrollUp",
+                "semanticTag": 1587
+              },
+              {
+                "voice": "向下滚动",
+                "operate": "Shift+Space",
+                "action": "scrollDown",
+                "semanticTag": 1588
+              }
+            ]
+          },
+          {
+            "name": "三角洲行动",
+            "enterVoice": "进入三角洲行动",
+            "exitVoice": "退出三角洲行动",
+            "obj": "爆闪",
+            "items": [
+              {
+                "voice": "爆闪",
+                "operate": "单击U键",
+                "action": "flash",
+                "semanticTag": 20000
+              },
+              {
+                "voice": "红外",
+                "operate": "单击Y键",
+                "action": "ir",
+                "semanticTag": 20001
+              },
+              {
+                "voice": "切换倍率",
+                "operate": "单击N键",
+                "action": "toggleZoom",
+                "semanticTag": 20002
+              },
+              {
+                "voice": "脚架",
+                "operate": "单击J键",
+                "action": "bipod",
+                "semanticTag": 20003
+              },
+              {
+                "voice": "测距",
+                "operate": "单击K键",
+                "action": "rangeFind",
+                "semanticTag": 20004
+              },
+              {
+                "voice": "清除负面效果",
+                "operate": "单击H键",
+                "action": "clearDebuff",
+                "semanticTag": 20005
+              },
+              {
+                "voice": "治疗",
+                "operate": "单击5键",
+                "action": "heal",
+                "semanticTag": 20006
+              },
+              {
+                "voice": "打开地图/关闭地图",
+                "operate": "单击M键",
+                "action": "toggleMap",
+                "semanticTag": 20007
+              },
+              {
+                "voice": "飞刃准备/准备飞刃/烟雾弹准备/炸弹准备/闪光弹准备/电刺准备/手雷准备/燃烧弹准备/地雷准备/投掷准备/准备投掷",
+                "operate": "释放按键\n按下V键",
+                "action": "prepareThrow",
+                "semanticTag": 20012
+              },
+              {
+                "voice": "静步",
+                "operate": "单击CAPS",
+                "action": "quietSteps"
+              },
+              {
+                "voice": "打开夜视/关闭夜视",
+                "operate": "Alt+K",
+                "action": "nightSight"
+              },
+              {
+                "voice": "开启防御/修理载具",
+                "operate": "按下G键",
+                "action": "defense",
+                "semanticTag": 20008
+              },
+              {
+                "voice": "干扰弹",
+                "operate": "按下X键",
+                "action": "flare",
+                "semanticTag": 20009
+              },
+              {
+                "voice": "切换飞行模式",
+                "operate": "单击Z键",
+                "action": "toggleFlyMode",
+                "semanticTag": 20010
+              },
+              {
+                "voice": "切换视角",
+                "operate": "按下C键",
+                "action": "toggleView",
+                "semanticTag": 20011
+              },
+              {
+                "voice": "健康界面",
+                "operate": "单击F3",
+                "action": "health"
+              }
+            ],
+            "enterTag": 23,
+            "exitTag": 24
+          },
+          {
+            "name": "PUBG",
+            "enterVoice": "进入吃鸡",
+            "exitVoice": "退出吃鸡",
+            "obj": "卧倒",
+            "items": [
+              {
+                "voice": "卧倒",
+                "operate": "单击Z键",
+                "action": "prone",
+                "semanticTag": 20030
+              },
+              {
+                "voice": "蹲下",
+                "operate": "单击C键",
+                "action": "crouch",
+                "semanticTag": 20031
+              },
+              {
+                "voice": "切换射击模式",
+                "operate": "单击B键",
+                "action": "firingMode",
+                "semanticTag": 20032
+              },
+              {
+                "voice": "收起武器",
+                "operate": "单击X键",
+                "action": "holsterWeapons",
+                "semanticTag": 20033
+              },
+              {
+                "voice": "变更瞄具",
+                "operate": "Alt+右键",
+                "action": "sightChange",
+                "semanticTag": 20034
+              },
+              {
+                "voice": "手榴弹",
+                "operate": "NUM1",
+                "action": "fragGrenade",
+                "semanticTag": 20035
+              },
+              {
+                "voice": "闪光弹",
+                "operate": "NUM2",
+                "action": "stunGrenade",
+                "semanticTag": 20036
+              },
+              {
+                "voice": "烟雾弹",
+                "operate": "NUM3",
+                "action": "smokeGrenade",
+                "semanticTag": 20037
+              },
+              {
+                "voice": "燃烧弹",
+                "operate": "NUM4",
+                "action": "molotovCocktail",
+                "semanticTag": 20038
+              },
+              {
+                "voice": "诱饵弹",
+                "operate": "NUM5",
+                "action": "decoyGrenade",
+                "semanticTag": 20039
+              },
+              {
+                "voice": "尖刺陷阱",
+                "operate": "NUM6",
+                "action": "spikeTrap",
+                "semanticTag": 20040
+              },
+              {
+                "voice": "粘弹",
+                "operate": "NUM7",
+                "action": "stickyBomb"
+              },
+              {
+                "voice": "篮圈手榴弹",
+                "operate": "NUM8",
+                "action": "bzGrenade",
+                "semanticTag": 20042
+              },
+              {
+                "voice": "查看武器",
+                "operate": "单击J键",
+                "action": "inspectWeapon",
+                "semanticTag": 20043
+              },
+              {
+                "voice": "使用医疗箱",
+                "operate": "单击7键",
+                "action": "medKit",
+                "semanticTag": 20044
+              },
+              {
+                "voice": "使用急救包",
+                "operate": "单击8键",
+                "action": "firstAidKit",
+                "semanticTag": 20045
+              },
+              {
+                "voice": "使用绷带",
+                "operate": "单击9键",
+                "action": "bandage",
+                "semanticTag": 20046
+              },
+              {
+                "voice": "治疗",
+                "operate": "单击-键",
+                "semanticTag": 20006
+              },
+              {
+                "voice": "使用肾上腺素",
+                "operate": "NUM-",
+                "action": "adSyringe"
+              },
+              {
+                "voice": "止痛药",
+                "operate": "NUM+",
+                "action": "painkiller",
+                "semanticTag": 20049
+              },
+              {
+                "voice": "饮料",
+                "operate": "NUM.",
+                "action": "energyDrink",
+                "semanticTag": 20050
+              },
+              {
+                "voice": "打开地图/关闭地图",
+                "operate": "单击M键",
+                "semanticTag": 20007
+              },
+              {
+                "voice": "一号表情/一号喷漆",
+                "operate": "Ctrl+NUM1",
+                "action": "emoteSpray1",
+                "semanticTag": 20052
+              },
+              {
+                "voice": "二号表情/二号喷漆",
+                "operate": "Ctrl+NUM2",
+                "action": "emoteSpray2",
+                "semanticTag": 20053
+              },
+              {
+                "voice": "三号表情/三号喷漆",
+                "operate": "Ctrl+NUM3",
+                "action": "emoteSpray3",
+                "semanticTag": 20054
+              },
+              {
+                "voice": "四号表情/四号喷漆",
+                "operate": "Ctrl+NUM4",
+                "action": "emoteSpray4",
+                "semanticTag": 20055
+              },
+              {
+                "voice": "五号表情/五号喷漆",
+                "operate": "Ctrl+NUM5",
+                "action": "emoteSpray5",
+                "semanticTag": 20056
+              },
+              {
+                "voice": "六号表情/六号喷漆",
+                "operate": "Ctrl+NUM6",
+                "action": "emoteSpray6",
+                "semanticTag": 20057
+              },
+              {
+                "voice": "七号表情/七号喷漆",
+                "operate": "Ctrl+NUM7",
+                "action": "emoteSpray7",
+                "semanticTag": 20058
+              },
+              {
+                "voice": "八号表情/八号喷漆",
+                "operate": "Ctrl+NUM8",
+                "action": "emoteSpray8",
+                "semanticTag": 20059
+              }
+            ],
+            "enterTag": 25,
+            "exitTag": 26
+          }
+        ],
+        "enterTag": 5
+      },
+      {
+        "name": "保持唤醒模式",
+        "enterVoice": "切换到保持唤醒模式",
+        "exitVoice": "",
+        "items": [
+          {
+            "subVoice": "无"
+          }
+        ],
+        "subGroups": [],
+        "enterTag": 8
+      },
+      {
+        "name": "自动点击模式",
+        "enterVoice": "切换到自动点击模式",
+        "exitVoice": "",
+        "items": [
+          {
+            "subVoice": "自动点击一",
+            "semanticTag": 900,
+            "action": "autoClick1"
+          },
+          {
+            "subVoice": "自动点击二",
+            "semanticTag": 901,
+            "action": "autoClick2"
+          },
+          {
+            "subVoice": "自动点击三",
+            "semanticTag": 902,
+            "action": "autoClick3"
+          },
+          {
+            "subVoice": "自动点击四",
+            "semanticTag": 903,
+            "action": "autoClick4"
+          },
+          {
+            "subVoice": "自动点击五",
+            "semanticTag": 904,
+            "action": "autoClick5"
+          },
+          {
+            "subVoice": "自动点击六",
+            "semanticTag": 905,
+            "action": "autoClick6"
+          },
+          {
+            "subVoice": "自动点击七",
+            "semanticTag": 906,
+            "action": "autoClick7"
+          },
+          {
+            "subVoice": "自动点击八",
+            "semanticTag": 907,
+            "action": "autoClick8"
+          },
+          {
+            "subVoice": "自动点击九",
+            "semanticTag": 908,
+            "action": "autoClick9"
+          },
+          {
+            "subVoice": "自动点击十",
+            "semanticTag": 909,
+            "action": "autoClick10"
+          }
+        ],
+        "subGroups": [],
+        "enterTag": 7
+      },
+      {
+        "name": "宏模式",
+        "enterVoice": "切换到宏模式",
+        "exitVoice": "",
+        "items": [
+          {
+            "subVoice": "执行宏一",
+            "semanticTag": 950,
+            "action": "macro1"
+          },
+          {
+            "subVoice": "执行宏二",
+            "semanticTag": 951,
+            "action": "macro2"
+          },
+          {
+            "subVoice": "执行宏三",
+            "semanticTag": 952,
+            "action": "macro3"
+          },
+          {
+            "subVoice": "执行宏四",
+            "semanticTag": 953,
+            "action": "macro4"
+          },
+          {
+            "subVoice": "执行宏五",
+            "semanticTag": 954,
+            "action": "macro5"
+          },
+          {
+            "subVoice": "执行宏六",
+            "semanticTag": 955,
+            "action": "macro6"
+          },
+          {
+            "subVoice": "执行宏七",
+            "semanticTag": 956,
+            "action": "macro7"
+          },
+          {
+            "subVoice": "执行宏八",
+            "semanticTag": 957,
+            "action": "macro8"
+          },
+          {
+            "subVoice": "执行宏九",
+            "semanticTag": 958,
+            "action": "macro9"
+          },
+          {
+            "subVoice": "执行宏十",
+            "semanticTag": 959,
+            "action": "macro10"
+          }
+        ],
+        "subGroups": [],
+        "enterTag": 9
+      },
+      {
+        "name": "设置模式",
+        "enterVoice": "切换到设置模式",
+        "exitVoice": "",
+        "items": [
+          {
+            "subVoice": "无"
+          }
+        ],
+        "subGroups": [],
+        "enterTag": 6
+      }
+    ]
+  }
+]
